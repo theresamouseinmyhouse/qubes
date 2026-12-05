@@ -1,0 +1,101 @@
+# Twists: what happens when no symbol shows. Each line starts with its type:
+#   harder:   It Gets Harder. The try works, or almost works, but something new gets in the way.
+#   step-in:  Someone Steps In. Another Hero or neighbor gets a chance to help.
+#   cost:     It Costs Something. It works, but not for free.
+# Must fit almost any scene (indoors, outdoors, underwater, in space): no props, weather, or places it assumes.
+# Add new entries at the END of this file, so links people have shared keep working. Lines starting with # are ignored.
+harder: A sudden gust of wind scatters everything everywhere!
+harder: It works, but now everything starts to drip, drip, drip.
+harder: Just as you finish, a loud noise makes everyone jump and drop what they're holding.
+harder: It almost works, but something big slides right into the way.
+harder: Something rolls away and goes bouncing off out of reach!
+harder: It works, but now there's a giant puddle in the way.
+harder: A flock of noisy birds swoops in and makes a mess.
+harder: You get close, but the ground turns slippery and wobbly.
+harder: It works, but the lights flicker out.
+harder: Just then, someone shouts, "Wait! There's another one!"
+harder: A clock starts ticking. You'll have to hurry!
+harder: It almost works, but everything gets tangled in a knot.
+harder: It works, but now everyone is watching, and the pressure is on.
+harder: Someone blocks the way and says, "Not until you answer my riddle!"
+harder: It works, but it was so loud it woke someone up, and they're grumpy.
+harder: The ground starts to shake a little, and everything wobbles.
+harder: It works, but the thing you need ends up stuck way up high.
+harder: A thick fog rolls in, and it's hard to see.
+harder: You get it open, and out tumbles way more than you expected!
+harder: It works, but now it's going the wrong way!
+harder: Something sticky gets all over everything.
+harder: It almost works, but a piece snaps off.
+harder: Just as you reach it, it hops away!
+harder: It works, but now there are two of them.
+harder: A huge sneeze sends everything flying.
+harder: It works, but now there's no way back the way you came.
+harder: Halfway there, the way splits in two, and nobody remembers which way to go.
+harder: It works, but someone important doesn't like the idea one bit.
+harder: A wall of bubbles floats in and blocks the way.
+harder: It works, but now it's spinning and won't stop.
+harder: It almost works, but it's just a little too far to reach.
+harder: Suddenly, everything gets very, very cold.
+step-in: It's too much for one. Who can lend a hand?
+step-in: You can't quite do it alone. Which friend jumps in to help?
+step-in: A neighbor pops up and says, "I know a trick! Want to try it together?"
+step-in: Someone nearby has been watching. What do they offer to do?
+step-in: It needs two pairs of hands. Who will hold the other end?
+step-in: You're stuck, but a friend has a different idea. What is it?
+step-in: A small voice calls out, "Let me try! I can fit!"
+step-in: It won't budge. Who can push from the other side?
+step-in: A neighbor you haven't met yet comes over to help. Who are they?
+step-in: Somebody else will have to finish it. Who steps up?
+step-in: You need someone taller. Who can help you reach?
+step-in: Someone has exactly what you need, but you'll have to ask nicely.
+step-in: It takes a big cheer to keep going. Who cheers the loudest?
+step-in: A friend says, "Climb on my shoulders!" Who is it?
+step-in: You need someone to keep watch while you try. Who will?
+step-in: Another Hero gets a turn. What do you try?
+step-in: A neighbor waves from a window: "I saw what happened! Follow me!"
+step-in: You can only do it if someone holds the light. Who can?
+step-in: Someone quiet has been waiting for a chance to help. Who are they?
+step-in: It needs someone gentle. Who has the softest touch?
+step-in: You need a distraction. Who can make the biggest, silliest noise?
+step-in: A friend arrives just in time, carrying something useful. What is it?
+step-in: It's a job for someone fast. Who will race over?
+step-in: Someone remembers a song that might help. Who starts singing?
+step-in: You'll need a lookout up high. Who can climb?
+step-in: The neighbor you met earlier comes back to help. What do they bring?
+step-in: Someone has to ask for help, and that takes courage. Who is brave enough?
+step-in: It needs someone who's good at puzzles. Who takes a look?
+step-in: An animal friend tugs your sleeve and points somewhere. Who follows?
+step-in: It's too heavy for one, but maybe everyone together could. Ready, set, lift!
+step-in: Someone offers to help, but only if you help them first. What do they need?
+cost: It works, but something you were carrying goes missing.
+cost: It works, but you're too tired to run for a little while.
+cost: You do it, but you get covered in mud.
+cost: It works, but you have to give up your snack.
+cost: It works, but now your shoes are soaking wet.
+cost: You do it, but now nobody is sure which way is home.
+cost: It works, but it takes so long that you're running late.
+cost: It works, but you have to promise a favor in return.
+cost: It works, but something gets a big rip in it.
+cost: You do it, but you drop something important along the way.
+cost: It works, but you used up the very last one.
+cost: It works, but now someone is a little upset with you.
+cost: It works, but your voice is all squeaky for a while.
+cost: It works, but you have to leave something behind.
+cost: You do it, but something you love gets a little bit broken.
+cost: It works, but now everyone is sticky.
+cost: It works, but the noise sends the birds flying away.
+cost: It works, but you have to take the long way around.
+cost: It works, but you have to trade away something you like.
+cost: It works, but now you've got the hiccups.
+cost: You do it, but your hair is sticking straight up.
+cost: It works, but you get lost for a little while.
+cost: It works, but you have to share the prize.
+cost: It works, but there's no taking it back.
+cost: It works, but now your pockets are empty.
+cost: It works, but someone has to stay behind to keep it working.
+cost: It works, but it makes a big mess that someone has to clean up.
+cost: You do it, but you forget something important you were supposed to remember.
+cost: It works, but now everyone knows your secret.
+cost: It works, but first you have to do a silly dance.
+cost: It works, but it uses up all the daylight.
+cost: It works, but you'll have to come back and fix it later.

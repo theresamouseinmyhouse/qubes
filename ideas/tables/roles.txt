@@ -1,0 +1,49 @@
+# Neighbor roles (jobs). Anyone or anything could have this job: no animal-only jobs. Title Case.
+# Add new entries at the END of this file, so links people have shared keep working. Lines starting with # are ignored.
+Baker
+Lighthouse Keeper
+Ferry Captain
+Gardener
+Train Conductor
+Janitor
+Musician
+Painter
+Mail Carrier
+Librarian
+Chef
+Doctor
+Firefighter
+Teacher
+Farmer
+Mayor
+Shopkeeper
+Inventor
+Pilot
+Tailor
+Plumber
+Scientist
+Juggler
+Dancer
+Crossing Guard
+Ice Cream Seller
+Zookeeper
+Builder
+Bus Driver
+Photographer
+Detective
+Clockmaker
+Beekeeper
+Lifeguard
+Window Washer
+Delivery Driver
+Knitter
+Toymaker
+Storyteller
+Magician
+Astronaut
+Weather Reporter
+Hairdresser
+Flower Seller
+Map Maker
+Puppeteer
+Park Ranger

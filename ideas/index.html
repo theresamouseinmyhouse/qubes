@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QUBES Story Starters: places, neighbors, and trouble for your next game</title>
+  <meta name="description" content="Stuck at the start of a QUBES game? Roll for a place, a neighbor, a little trouble, and a twist. Free, one tap each.">
+  <meta name="theme-color" content="#fff8ec">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="preload" href="../assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="ideas.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="QUBES home">
+        <img src="../assets/logo.png" alt="" width="759" height="185">
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap ideas">
+    <span class="eyebrow">For the Narrator</span>
+    <h1>Story Starters</h1>
+    <p class="lead narrow">Stuck at the start? Roll for a place, a neighbor, and a little trouble. Use what you like, and change the rest.</p>
+
+    <div class="btn-row ideas-actions" id="actions" hidden>
+      <button type="button" class="btn btn-blue" id="roll-all">Roll all</button>
+      <button type="button" class="btn" id="copy-link">Copy link</button>
+    </div>
+    <input type="text" id="link-box" class="link-box" readonly hidden aria-label="Link to these results">
+
+    <p class="note narrow" id="load-error">The idea lists didn't load. Check your connection and refresh the page. If it still doesn't work, try a newer browser.</p>
+
+    <div class="idea-cards" id="cards" aria-live="polite" hidden>
+      <article class="card yellow idea">
+        <div class="idea-head">
+          <h2>Where are we?</h2>
+          <button type="button" class="btn idea-roll" data-roll="p" aria-label="Roll a new place">Roll</button>
+        </div>
+        <p class="idea-result" id="out-p"></p>
+      </article>
+
+      <article class="card blue idea">
+        <div class="idea-head">
+          <h2>Who else is here?</h2>
+          <button type="button" class="btn idea-roll" data-roll="n" aria-label="Roll a new neighbor">Roll</button>
+        </div>
+        <p class="idea-result" id="out-n"></p>
+        <p class="idea-sub" id="out-n-sub"></p>
+      </article>
+
+      <article class="card red idea">
+        <div class="idea-head">
+          <h2>Uh-oh!</h2>
+          <button type="button" class="btn idea-roll" data-roll="h" aria-label="Roll new trouble">Roll</button>
+        </div>
+        <p class="idea-result idea-sentence" id="out-h"></p>
+      </article>
+
+      <article class="card purple idea">
+        <div class="idea-head">
+          <h2>Twist</h2>
+          <button type="button" class="btn idea-roll" data-roll="t" aria-label="Roll a new twist">Roll</button>
+        </div>
+        <span class="eyebrow idea-type" id="out-t-label"></span>
+        <p class="idea-result idea-sentence" id="out-t"></p>
+      </article>
+    </div>
+
+    <p class="narrow idea-foot">New to QUBES? <a href="../">Start here</a>. Every roll is random, made right on your device.</p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+# Places: the second half of "Where are we?". Title Case.
+# Add new entries at the END of this file, so links people have shared keep working. Lines starting with # are ignored.
+Treehouse
+Harbor
+Bakery
+Train Station
+Island
+Library
+Mountain
+Park
+Submarine
+Farm
+Castle
+Lighthouse
+Garden
+Market
+Zoo
+Toy Shop
+Playground
+Pond
+Forest
+Cave
+Beach
+Ice Rink
+Circus Tent
+Museum
+Post Office
+Airport
+Fire Station
+Bridge
+Swimming Pool
+Kitchen
+Backyard
+Bus Stop
+Cloud City
+Rocket Ship
+Pirate Ship
+Bookshop
+Barn
+Ice Cream Shop
+Carousel
+Moon Base
+Village
+Orchard
+Meadow
+Laundromat
+Pet Shop
+Music Hall
+Snow Fort
+Pizza Parlor
+Greenhouse
+Sandcastle
+Campground
+Waterfall
+Workshop
+Clock Tower
