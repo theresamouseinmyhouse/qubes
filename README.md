@@ -34,11 +34,11 @@ When you replace a bracketed placeholder, you can also drop its `<span class="to
 
 ## Print & Play rulebook (`rules/`)
 
-Three editions, all built from the same text: `rules/compact.html` (8 pages plus a spinner sheet, the main download), `rules/index.html` (full size, 22 pages), and `rules/index.html?2up` (the full pages two per landscape sheet, without the spinner pages).
+Two editions, both built from the same page: `rules/index.html` (one page per sheet, 16 rulebook pages plus 2 spinner pages, the main download) and `rules/index.html?2up` (the 16 rulebook pages two per landscape sheet, without the spinner pages). It follows Qubes Rulebook 3 (2026-12-26); the old compact edition was dropped then, because the book is short now.
 
-`rules/index.html` is a print-friendly copy of the rulebook for remote playtesters, rewritten for paper spinners instead of cubes and stickers. **The Figma file is the master copy.** When the Figma rules change, update `rules/index.html` and `rules/compact.html` to match. `rules/SPINNER-CHANGES.md` lists every place the spinner edition differs from Figma.
+`rules/index.html` is a print-friendly copy of the rulebook for remote playtesters, rewritten for paper spinners instead of cubes and stickers. **The Figma file is the master copy.** When the Figma rules change, update `rules/index.html` to match. `rules/SPINNER-CHANGES.md` lists every place the spinner edition differs from Figma.
 
-Each `<section class="page">` is one printed page, sized to fit both Letter and A4. After editing, rebuild the PDFs in `downloads/` (compact, 2-up, full and spinners-only, each in Letter and A4) by printing `rules/` from Chrome, or with any headless-Chrome PDF script. Check that every page still fits on one sheet.
+Each `<section class="page">` is one printed page, sized to fit both Letter and A4. After editing, rebuild the PDFs in `downloads/` (full, 2-up and spinners-only, each in Letter and A4) by printing `rules/` from Chrome, or with any headless-Chrome PDF script. Check that every page still fits on one sheet.
 
 The page is `noindex` and is linked only from the "Playing remotely?" section, so the home page stays spoiler-free.
 

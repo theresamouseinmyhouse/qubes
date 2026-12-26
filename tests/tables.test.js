@@ -11,7 +11,7 @@ const MIN = {
   hooks: 60, twists: 90,
 };
 
-// From QUBES Rulebook 2, so paper and web match.
+// From QUBES Rulebook 2 (the current Rulebook 3 has no idea tables, but these still fit it).
 const BOOK = {
   'place-words': ['Floating', 'Underground', 'Bouncy', 'Upside-Down', 'Giant', 'Musical', 'Cozy', 'Clockwork', 'Foggy', 'Sparkly'],
   places: ['Treehouse', 'Harbor', 'Bakery', 'Train Station', 'Island', 'Library', 'Mountain', 'Park', 'Submarine', 'Farm'],

@@ -7,7 +7,7 @@
     QUBES Print & Play rulebook.
     The Figma file is the master copy of the rulebook. This page is a print-friendly
     copy for remote playtesters, rewritten for paper spinners instead of cubes and
-    stickers (see SPINNER-CHANGES.md). When the Figma rules change, update this page too.
+    stickers (see SPINNER-CHANGES.md; matches Qubes Rulebook 3, 16 pages). When the Figma rules change, update this page too.
     Linked only from the "Playing remotely?" section of the home page.
   -->
   <title>QUBES Print &amp; Play Rulebook</title>
@@ -51,8 +51,7 @@
     <a href="../">← qubesgame.com</a>
     <a href="../downloads/qubes-print-and-play-letter.pdf">PDF (Letter)</a>
     <a href="../downloads/qubes-print-and-play-a4.pdf">PDF (A4)</a>
-    <a href="compact.html">Compact (8 pages)</a>
-    <button type="button" onclick="window.print()">Print</button>
+        <button type="button" onclick="window.print()">Print</button>
   </div>
 </header>
 <p class="screen-note">Printing from here: choose your paper size and set scale to 100% (or “Actual size”). Turn on “Background graphics” for color.</p>
@@ -62,7 +61,7 @@
 <!-- 1. Cover -->
 <section class="page cover" aria-label="Cover">
   <img class="logo" src="../assets/logo.png" alt="QUBES" width="759" height="185">
-  <p class="tag">A Kids First TTRPG</p>
+  <p class="tag">A Storytelling Game for Kids</p>
   <p class="edition">Print &amp; Play Edition</p>
   <div class="tile-row" aria-hidden="true">
     <span class="tile focus"><svg><use href="#i-focus"/></svg></span>
@@ -71,420 +70,307 @@
     <span class="tile wild"><svg><use href="#i-wild"/></svg></span>
   </div>
   <div class="facts">
-    <div><svg aria-hidden="true"><use href="#i-people"/></svg>2+ Players</div>
+    <div><svg aria-hidden="true"><use href="#i-people"/></svg>2+ players</div>
     <div><svg aria-hidden="true"><use href="#i-person"/></svg>Ages 4+</div>
-    <div><svg aria-hidden="true"><use href="#i-clock"/></svg>15+ Minutes</div>
+    <div><svg aria-hidden="true"><use href="#i-clock"/></svg>15+ minutes</div>
   </div>
   <p class="foot"><span class="foot-full">Your paper spinners are on the last two pages.</span><span class="foot-2up">Print the spinner pages separately, at full size.</span></p>
 </section>
 
-<!-- 2. Quick start -->
-<section class="page" aria-label="Quick start">
-  <span class="eyebrow">Quick Start</span>
-  <h1>Get playing, fast!</h1>
-  <p class="lead">One narrator tells the story, everyone else plays a character.</p>
-  <ol class="steps">
-    <li><span class="n">1</span><div><h3>Narrator sets the scene</h3><p>Say where everyone is and what is happening.</p></div></li>
-    <li><span class="n">2</span><div><h3>Players say what they want to do</h3><p>“Gus wants to try to calm Bonnie down.”</p></div></li>
-    <li><span class="n">3</span><div><h3>Narrator names a symbol</h3><p>“Give me a <strong class="k-kind">Kindness</strong> spin!”</p></div></li>
-    <li><span class="n">4</span><div><h3>Spin your spinners</h3><p>Any matching symbol is a success!</p></div></li>
-  </ol>
-  <div class="dark" style="display:flex;align-items:center;gap:3cqw;margin-top:6cqw">
-    <span class="tile kind md"><svg aria-hidden="true"><use href="#i-kind"/></svg></span>
-    <b style="font-size:var(--fs-body)">OR</b>
-    <span class="tile wild md"><svg aria-hidden="true"><use href="#i-wild"/></svg></span>
-    <p>Match the symbol or spin a <span class="y">Wild</span> to succeed!</p>
-  </div>
-  <div class="note">
-    <h4>No match? No problem!</h4>
-    <p>The Narrator adds a <strong class="twist-word">Twist</strong>. Something changes, and the story keeps moving.</p>
+<!-- 2. Welcome -->
+<section class="page roomy" aria-label="Welcome">
+  <h1>Welcome to Qubes!</h1>
+  <div class="prose">
+    <p>Qubes is a game of make believe where you and a group of brave explorers will chart a course through the unknown to tell a story that’s never been told before.</p>
+    <p>It may sound scary to brave new trails while carrying the heavy burden of leadership, but fear not! Your crew is made up of expert imaginators who are brimming with ideas. If you are ever stuck, ask them for guidance. If you are ever lost, turn to them for direction. And if you are ever nervous that you are doing it wrong, take a moment to look at their faces. See how absolutely thrilled they are that a grown-up, someone who is normally quite boring and serious, has decided to be a kid again and play a game of make believe.</p>
+    <p>There’s no script and no way to lose. By choosing to play, you have already won. Everything else you do is just a bonus.</p>
   </div>
 </section>
 
-<!-- 3. The symbols -->
-<section class="page" aria-label="The symbols">
-  <span class="eyebrow">Spinner Spaces</span>
-  <h1>The Symbols</h1>
-  <p class="lead">Each spinner will have at least one of these four symbols.</p>
-  <div class="cards">
-    <div class="card c-blue"><span class="tile focus"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Focus</h3><p class="sub">Thinking and figuring out</p><p class="eg">Riddles, maps, finding clues</p></div></div>
-    <div class="card c-purple"><span class="tile effort"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Effort</h3><p class="sub">Might and movement</p><p class="eg">Climbing, running, lifting, chasing</p></div></div>
-    <div class="card c-red"><span class="tile kind"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Kindness</h3><p class="sub">Feelings and connection</p><p class="eg">Comforting, making friends, being brave</p></div></div>
-    <div class="card c-gold"><span class="tile wild"><svg aria-hidden="true"><use href="#i-wild"/></svg></span><div><h3>Wild</h3><p class="sub">Matches any symbol</p><p class="eg">Counts as whatever is asked for</p></div></div>
+<!-- 3. Symbols and terms -->
+<section class="page roomy" aria-label="Symbols and terms">
+  <h1>Symbols and Terms</h1>
+  <div class="sym-grid">
+    <div class="card c-blue"><span class="tile focus sm"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Focus</h3><p class="sub">Think it out</p></div><p class="eg">Riddles, maps, clues</p></div>
+    <div class="card c-purple"><span class="tile effort sm"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Effort</h3><p class="sub">Push and move</p></div><p class="eg">Climb, run, lift</p></div>
+    <div class="card c-red"><span class="tile kind sm"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Kindness</h3><p class="sub">Feel and connect</p></div><p class="eg">Comfort, share</p></div>
+    <div class="card c-gold"><span class="tile wild sm"><svg aria-hidden="true"><use href="#i-wild"/></svg></span><div><h3>Wild</h3><p class="sub">Any symbol</p></div><p class="eg">Only on the World Spinner</p></div>
   </div>
+  <dl class="terms">
+    <div><dt>Narrator:</dt> <dd>The grown-up who describes the world.</dd></div>
+    <div><dt>Hero:</dt> <dd>Everyone else plays a Hero.</dd></div>
+    <div><dt>Match:</dt> <dd>A spinner shows the symbol the Narrator asked for, or a Wild.</dd></div>
+    <div><dt>Super Success:</dt> <dd>Both spinners match.</dd></div>
+    <div><dt>Twist:</dt> <dd>Neither spinner matches, so things don’t go as planned.</dd></div>
+  </dl>
 </section>
 
-<!-- 4. World spinner: set the odds -->
-<section class="page" aria-label="World spinner: set the odds">
-  <span class="eyebrow">World Spinner</span>
-  <h1>Set the Odds</h1>
-  <p class="lead">Before you play, make one World Spinner. It decides how often things go right.</p>
+<!-- 4. Build the World Spinner -->
+<section class="page roomy" aria-label="Build the World Spinner">
+  <h1>Build the World Spinner</h1>
+  <p class="lead"><i>This spinner is your setting. Use it for many games.</i></p>
   <ol class="steps plain">
-    <li><span class="n">1</span><p class="txt">Take one blank spinner</p></li>
-    <li><span class="n">2</span><p class="txt">Draw a <strong class="k-wild">Wild</strong> in two spaces</p></li>
-    <li><span class="n">3</span><p class="txt">Draw one <strong class="k-focus">Focus</strong>, <strong class="k-effort">Effort</strong>, &amp; <strong class="k-kind">Kindness</strong> on the spinner</p></li>
-    <li><span class="n">4</span><p class="txt">Leave one space blank for now</p></li>
+    <li><span class="n">1</span><p class="txt d">Take one blank spinner</p></li>
+    <li><span class="n">2</span><p class="txt d">Draw 2 <span class="k-wild">Wilds</span></p></li>
+    <li><span class="n">3</span><p class="txt d">Draw 1 <span class="k-focus">Focus</span>, 1 <span class="k-effort">Effort</span>, and 1 <span class="k-kind">Kindness</span></p></li>
+    <li><span class="n">4</span><p class="txt d">Choose the last space for your story:</p></li>
   </ol>
-  <div class="tile-row" style="margin-top:6cqw" aria-label="A finished World Spinner: Focus, Effort, Kindness, Wild, Wild, and one blank space">
-    <span class="tile focus"><svg><use href="#i-focus"/></svg></span>
-    <span class="tile effort"><svg><use href="#i-effort"/></svg></span>
-    <span class="tile kind"><svg><use href="#i-kind"/></svg></span>
-    <span class="tile wild"><svg><use href="#i-wild"/></svg></span>
-    <span class="tile wild"><svg><use href="#i-wild"/></svg></span>
-    <span class="tile blank"><svg><use href="#i-blank"/></svg></span>
-  </div>
-  <div class="dark" style="margin-top:6cqw"><p>2 Wild spaces + 1 of each symbol = a 50% chance to succeed on every spin.</p></div>
-</section>
-
-<!-- 5. Customize the world -->
-<section class="page" aria-label="Customize the world">
-  <span class="eyebrow">World Spinner</span>
-  <h1>Customize the World</h1>
-  <p class="lead">Fill in the last space of the World Spinner.</p>
-  <div class="cards">
-    <div class="card c-blue"><span class="tile focus"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Mystery World</h3><p>More puzzles, riddles, and detective stories.</p></div></div>
-    <div class="card c-purple"><span class="tile effort"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Action World</h3><p>Extra chases, races, and big adventures.</p></div></div>
-    <div class="card c-red"><span class="tile kind"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Friendship World</h3><p>All about making friends and helping others.</p></div></div>
-    <div class="card c-gold"><span class="tile wild"><svg aria-hidden="true"><use href="#i-wild"/></svg></span><div><h3>Forgiving World</h3><p>Great for telling stories where things work out.</p></div></div>
+  <div class="sym-grid" style="margin-top:4cqw">
+    <div class="card c-blue"><span class="tile focus sm"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Mystery</h3><p>Puzzles, detectives</p></div></div>
+    <div class="card c-purple"><span class="tile effort sm"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Action</h3><p>Chases, races</p></div></div>
+    <div class="card c-red"><span class="tile kind sm"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Feeling</h3><p>Making friends</p></div></div>
+    <div class="card c-gold"><span class="tile wild sm"><svg aria-hidden="true"><use href="#i-wild"/></svg></span><div><h3>Forgiving</h3><p>Things work out</p></div></div>
   </div>
   <div class="note">
-    <h4>This is all you need to start!</h4>
-    <p>Tell the story with just the World Spinner before adding more.</p>
+    <h4>Not sure? Choose Forgiving.</h4>
+    <p>Your last space is what works out most often. For 50/50 odds, leave it blank.</p>
   </div>
 </section>
 
-<!-- 6. Example of play 1 -->
-<section class="page" aria-label="Example of play, part 1">
+<!-- 5. Build a Hero -->
+<section class="page roomy" aria-label="Build a Hero">
+  <h1>Build a Hero</h1>
+  <p class="lead"><i>Give each player a blank spinner, then ask:</i></p>
+  <ol class="steps">
+    <li><span class="n">1</span><div><h3>Who are you today?</h3><p>What’s your name? What do you look like? How do you feel?</p></div></li>
+    <li><span class="n">2</span><div><h3>What are you really good at?</h3><p>What can you do better than anyone else? What do you like to do?</p></div></li>
+    <li><span class="n">3</span><div><h3>Pick the symbol that fits the answer:</h3><p><strong class="k-focus">Focus</strong>, <strong class="k-effort">Effort</strong>, or <strong class="k-kind">Kindness</strong>. Draw it in one space. Leave the other five blank. No <strong class="k-wild">Wilds</strong>!</p></div></li>
+  </ol>
+  <div class="tile-row" style="margin-top:6cqw" aria-label="A new Hero Spinner: one Kindness space and five blank spaces">
+    <span class="tile kind md"><svg><use href="#i-kind"/></svg></span>
+    <span class="tile blank md"><svg><use href="#i-blank"/></svg></span>
+    <span class="tile blank md"><svg><use href="#i-blank"/></svg></span>
+    <span class="tile blank md"><svg><use href="#i-blank"/></svg></span>
+    <span class="tile blank md"><svg><use href="#i-blank"/></svg></span>
+    <span class="tile blank md"><svg><use href="#i-blank"/></svg></span>
+  </div>
+  <div class="note">
+    <h4>Growing your Hero</h4>
+    <p>At the end of each adventure, each Hero gets to choose one more symbol to draw on their spinner. Symbols stay on for good. Spinner full? Start a new Hero, or swap an old symbol.</p>
+  </div>
+</section>
+
+<!-- 6. Your job as Narrator -->
+<section class="page roomy" aria-label="Your job as Narrator">
+  <h1>Your Job as Narrator</h1>
+  <p class="lead"><i>Your job is to listen and react.</i></p>
+  <div class="prose">
+    <p>Heroes will have ideas. They might be good or bad, kind or unfair, silly or serious. Listen to them, accept them, and then decide how the world reacts.</p>
+  </div>
+  <div class="note" style="margin:0 0 4cqw">
+    <h4>Your North Star</h4>
+    <p>Not sure what should happen next? Ask yourself:<br><b class="ink">“What would help my kid feel the consequence of this choice in a safe, playful way?”</b></p>
+  </div>
+  <div class="prose">
+    <p>If they’re kind to someone grumpy, show the warmth it creates. If they push too hard, give them a funny, low-stakes Twist.</p>
+    <h3>When a Hero Becomes a Troublemaker</h3>
+    <p>“Yes, and…” doesn’t mean approving of every choice. It means accepting that it happened, then letting the world react honestly.</p>
+    <p>If a Hero starts a fight, then yes, that happened… and now the neighbors are scared, or the town guards are looking for them. The Hero stays in the story and feels the consequence of the choice.</p>
+  </div>
+</section>
+
+<!-- 7. Setting the scene -->
+<section class="page roomy" aria-label="Setting the scene">
+  <h1>Setting the Scene</h1>
+  <p class="lead"><i>Build the world together. Ask your players:</i></p>
+  <ol class="steps tight">
+    <li><span class="n">1</span><div><h3>Where are we?</h3><p>Use the room. The couch is an island, the blanket is a river. Each Hero names one thing they see, hear, or smell.</p></div></li>
+    <li><span class="n">2</span><div><h3>Who else is here?</h3><p>Grab some toys. Who are they, and why are they here?</p></div></li>
+    <li><span class="n">3</span><div><h3>Who is the Troublemaker?</h3><p>Decide together who is making trouble.</p></div></li>
+    <li><span class="n">4</span><div><h3>What’s the problem?</h3><p>What trouble did they make?</p></div></li>
+  </ol>
+  <div class="note blue">
+    <h4>The Secret Sentence</h4>
+    <p>Narrator, privately write this down:<br><i>“The Troublemaker, <b>[who]</b>, is acting out because <b>[simple reason]</b>. If nobody helps, <b>[what goes wrong]</b>.”</i></p>
+  </div>
+  <div class="note" style="margin-top:var(--gap)">
+    <h4>Why keep it secret?</h4>
+    <p>Finding the hidden reason teaches kids to look for one in real life, too.</p>
+  </div>
+</section>
+
+<!-- 8. Start the story -->
+<section class="page roomy" aria-label="Start the story">
+  <h1>Start the Story</h1>
+  <p class="lead"><i>Begin when the problem shows up. Decide:</i></p>
+  <ol class="steps tight">
+    <li><span class="n">1</span><div><h3>Neighbor</h3><p>Who notices the trouble first?</p></div></li>
+    <li><span class="n">2</span><div><h3>Place</h3><p>Where are they?</p></div></li>
+    <li><span class="n">3</span><div><h3>Effect</h3><p>What did the trouble do to them?</p></div></li>
+  </ol>
+  <h3 class="sub-h">Then open with one of these:</h3>
+  <div class="quote">“You’re having a calm morning at <b>[Place]</b> when CRASH! You hear <b>[sound from Effect]</b>. You peek outside and see <b>[Neighbor]</b>. What do you do?”</div>
+  <div class="quote">“Knock, knock, knock! You open the door to <b>[Place]</b>. <b>[Neighbor]</b> is standing there looking <b>[feeling from Effect]</b>. ‘Help!’ they say. What do you do?”</div>
+  <div class="note" style="margin-top:var(--gap)">
+    <h4>Keep it under 15 seconds.</h4>
+    <p>Paint one tiny detail, start in the action, and always end with “What do you do?”</p>
+  </div>
+</section>
+
+<!-- 9. How a turn works -->
+<section class="page roomy" aria-label="How a turn works">
+  <h1>How a Turn Works</h1>
+  <p class="lead"><i>The Hero holding the World Spinner has the spotlight.</i></p>
+  <ol class="steps tight">
+    <li><span class="n">1</span><div><h3>The Hero says what they try to do.</h3><p>“I want to ask what’s wrong.”</p></div></li>
+    <li><span class="n">2</span><div><h3>The Narrator picks a symbol.</h3><p>“Give me a <strong class="k-kind">Kindness</strong> spin!” If it’s easy, skip the spin. It just works.</p></div></li>
+    <li><span class="n">3</span><div><h3>Spin your Hero Spinner and the World Spinner together.</h3></div></li>
+  </ol>
+  <div class="outcomes">
+    <div class="outcome ok"><span class="pair"><span class="tile kind sm"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><span class="tile blank sm"><svg aria-hidden="true"><use href="#i-blank"/></svg></span></span><div><h3>One match: Success!</h3><p>It works.</p></div></div>
+    <div class="outcome super"><span class="pair"><span class="tile wild sm"><svg aria-hidden="true"><use href="#i-wild"/></svg></span><span class="tile kind sm"><svg aria-hidden="true"><use href="#i-kind"/></svg></span></span><div><h3>Two matches: Super Success!</h3><p>Something extra good happens.</p></div></div>
+    <div class="outcome twist"><span class="pair"><span class="tile effort sm"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><span class="tile blank sm"><svg aria-hidden="true"><use href="#i-blank"/></svg></span></span><div><h3>No match: Twist!</h3><p>Something changes.</p></div></div>
+  </div>
+  <ol class="steps tight" style="margin-top:3cqw">
+    <li><span class="n" style="background:var(--orange)">4</span><div><h3>Pass the World Spinner.</h3><p>The Narrator says what changed, then the next Hero takes a turn.</p></div></li>
+  </ol>
+</section>
+
+<!-- 10. Keep things moving -->
+<section class="page roomy" aria-label="Keep things moving">
+  <h1>Keep Things Moving</h1>
+  <p class="lead"><i>Every adventure makes three stops.</i></p>
+  <ol class="steps">
+    <li><span class="n">1</span><div><h3>Help the neighbor.</h3><p>The Heroes tackle the Effect from the start of the story. Then the neighbor sends them somewhere new.</p></div></li>
+    <li><span class="n">2</span><div><h3>Learn what’s really going on.</h3><p>Here they find out about the actual problem and who is causing it. That sends them to the Troublemaker.</p></div></li>
+    <li><span class="n">3</span><div><h3>Meet the Troublemaker.</h3><p>The Heroes try to learn what’s making the Troublemaker act out, and help make it right.</p></div></li>
+  </ol>
+  <div class="prose" style="margin-top:5cqw">
+    <p><b>If the Heroes fail, that’s ok.</b> The thing that could go wrong does, and it’s up to the Heroes to sort it out.</p>
+  </div>
+  <div class="note">
+    <h4>The end.</h4>
+    <p>When the problem is solved, celebrate, and every Hero draws a new symbol. 15 minutes is a full game.</p>
+  </div>
+</section>
+
+<!-- 11. Twists -->
+<section class="page roomy" aria-label="What's a Twist?">
+  <h1>What’s a Twist?</h1>
+  <p class="lead"><i>No match? Life’s like that sometimes. The Narrator adds a Twist, and the story keeps moving.</i></p>
+  <div class="cards">
+    <div class="card c-blue no-icon"><div><h3>It Gets Harder</h3><p class="sub">The try works, or almost works, but something new gets in the way.</p><p class="eg">You pry the gate open, and a flock of noisy geese rushes out!</p></div></div>
+    <div class="card c-purple no-icon"><div><h3>Someone Steps In</h3><p class="sub">Another Hero or neighbor gets a chance to help.</p><p class="eg">The log is too heavy for Gus. Bonnie, how do you help?</p></div></div>
+    <div class="card c-red no-icon"><div><h3>It Costs Something</h3><p class="sub">It works, but not for free.</p><p class="eg">You rescue the kite, but your hat blows onto the roof!</p></div></div>
+  </div>
+  <div class="note">
+    <h4>Something always changes.</h4>
+    <p>Stuck? Ask your kid, “What could go wrong next?” Some of the best moments come from a Twist.</p>
+  </div>
+</section>
+
+<!-- 12. Super Success -->
+<section class="page roomy" aria-label="Super Success">
+  <h1>Super Success</h1>
+  <p class="lead" style="margin-bottom:3cqw"><i>Both spinners match? Something extra good happens.</i></p>
+  <div class="tile-row" style="align-items:center;margin-bottom:4cqw" aria-label="Focus and Focus, or Kindness and Wild">
+    <span class="tile focus md"><svg><use href="#i-focus"/></svg></span>
+    <span class="tile focus md"><svg><use href="#i-focus"/></svg></span>
+    <b class="or">OR</b>
+    <span class="tile kind md"><svg><use href="#i-kind"/></svg></span>
+    <span class="tile wild md"><svg><use href="#i-wild"/></svg></span>
+  </div>
+  <div class="cards">
+    <div class="card c-blue no-icon"><div><h3>By luck</h3><p>You spin one. Add a bonus: a hidden door opens, a friend cheers, or the Hero finds something shiny.</p></div></div>
+    <div class="card c-purple no-icon"><div><h3>By asking</h3><p>For a huge idea, like lifting a house or flying to the moon, say it takes a Super Success. Anything less is a Twist.</p></div></div>
+    <div class="card c-gold no-icon"><div><h3 style="color:var(--ink)">Keep them special</h3><p>They’re rare at first. The more symbols a Hero earns, the more often they happen.</p></div></div>
+    <div class="card c-blue no-icon"><div><h3 style="color:var(--ink)">Steering the story gently</h3><p>Kid heading somewhere rough or too silly, like smashing everything? Ask for a Super Success. You’re still saying “yes,” but the odds nudge them toward a new idea or a funny Twist.</p></div></div>
+  </div>
+</section>
+
+<!-- 13. Tips for narrators -->
+<section class="page roomy" aria-label="Tips for narrators">
+  <h1>Tips for Narrators</h1>
+  <div class="prose tips">
+    <p><b>Ask, don’t tell.</b> “What do you see?” “How does your Hero feel?” Kids become co-authors.</p>
+    <p><b>Say yes.</b> A Hero wants to bounce on a giant mushroom to reach a cloud? Call for an Effort spin.</p>
+    <p><b>Keep scenes short.</b> Three or four spins per problem is more than enough.</p>
+    <p><b>Follow their energy.</b> If they love a new sidekick, make it the star.</p>
+    <p><b>Don’t plan past the next spin.</b> Let the spinners and the Twists decide how the problem gets solved.</p>
+  </div>
+  <div class="note blue">
+    <h4>When your kid is stuck</h4>
+    <p>Offer two choices: “Ask the owl why he’s sad, or look for his glasses?”</p>
+  </div>
+  <div class="note" style="margin-top:var(--gap)">
+    <h4>Before a Kindness spin</h4>
+    <p>Ask: “Why do you think they feel that way?”</p>
+  </div>
+</section>
+
+<!-- 14. What kids practice -->
+<section class="page roomy" aria-label="What kids practice">
+  <h1>What Kids Practice</h1>
+  <p class="lead" style="margin-bottom:3cqw"><i>Qubes is a safe place to try out choices.</i></p>
+  <div class="prose tips">
+    <p><b>Empathy.</b> The Troublemaker always has a reason. Kindness spins ask kids to find it.</p>
+    <p><b>Problem-solving.</b> Focus spins reward looking closely and thinking it through.</p>
+    <p><b>Trying hard things.</b> Effort spins reward giving it a go.</p>
+    <p><b>Bouncing back.</b> A Twist changes the plan, and the story keeps going.</p>
+    <p><b>Owning their choices.</b> The world reacts to what Heroes do, good or bad.</p>
+    <p><b>Taking turns.</b> The World Spinner gives everyone the spotlight.</p>
+  </div>
+  <div class="note blue">
+    <h4>Make it about your kid</h4>
+    <p>Give the Troublemaker a reason they’ll know: feeling left out, a new baby at home, or being scared of the dark.</p>
+  </div>
+  <div class="note" style="margin-top:var(--gap)">
+    <h4>After the game, ask:</h4>
+    <p>“Why do you think the Troublemaker did that?”<br>“What would you do if that happened to you?”</p>
+  </div>
+</section>
+
+<!-- 15. Example of play -->
+<section class="page" aria-label="Example of play: The Harbor Rescue">
   <span class="eyebrow">Example of Play</span>
-  <h1 style="margin-bottom:5cqw">The Harbor Rescue</h1>
+  <h1 style="margin-bottom:4cqw">The Harbor Rescue</h1>
   <div class="chat">
-    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">The sun is shining on Port Blossom Isle. Gus the Bus sees Bonnie the Bulldozer has a broken tread. “Go away!” Bonnie yells. What do you want to do?</p></div>
-    <div class="msg p"><p class="bubble">Gus wants to honk gently and ask her why she’s upset.</p><span class="avatar green" aria-label="Player">P</span></div>
-    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">Perfect. Spin for <strong class="k-kind">Kindness</strong> for Gus to make a friendly connection.</p></div>
-    <div class="spin-strip twist" role="img" aria-label="The spinner lands on Effort. No match: Twist!">
+    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">Bonnie the Bulldozer is blocking the harbor road. “Go away!” she yells. What do you do?</p></div>
+    <div class="msg p"><p class="bubble">Gus honks gently and asks her why she’s upset.</p><span class="avatar green" aria-label="Player">P</span></div>
+    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">Give me a <strong class="k-kind">Kindness</strong> spin!</p></div>
+    <div class="spin-strip twist" role="img" aria-label="The World Spinner lands on Effort and the Hero Spinner on a blank space. No match: Twist!">
       <span class="side">Spin</span>
-      <span class="box"><span class="tile effort md"><svg><use href="#i-effort"/></svg></span></span>
-      <span class="result">TWIST!</span>
+      <span class="box"><span class="who">World</span><span class="tile effort sm"><svg><use href="#i-effort"/></svg></span><span class="tile blank sm"><svg><use href="#i-blank"/></svg></span><span class="who">Hero</span></span>
+      <span class="result"><small>NO MATCH</small>TWIST!</span>
     </div>
-  </div>
-</section>
-
-<!-- 7. Example of play 2 -->
-<section class="page" aria-label="Example of play, part 2">
-  <div class="chat">
-    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">Bonnie grumbles a hello, but turns to drive away. She has a nasty wobble in her wheels.</p></div>
-    <div class="msg p"><p class="bubble">Can Gus look to see what’s making her so wobbly?</p><span class="avatar green" aria-label="Player">P</span></div>
-    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">Great idea. Spin for <strong class="k-focus">Focus</strong>!</p></div>
-    <div class="spin-strip" role="img" aria-label="The spinner lands on Wild. Success!">
+    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">Bonnie grumbles a hello, but turns to drive away. Her wheels have a nasty wobble.</p></div>
+    <div class="msg p"><p class="bubble">Can Gus see what’s making her wobble?</p><span class="avatar green" aria-label="Player">P</span></div>
+    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">Great idea. <strong class="k-focus">Focus</strong> spin!</p></div>
+    <div class="spin-strip" role="img" aria-label="The World Spinner lands on Wild and the Hero Spinner on Kindness. The Wild matches: Success!">
       <span class="side">Spin</span>
-      <span class="box"><span class="tile wild md"><svg><use href="#i-wild"/></svg></span></span>
-      <span class="result">SUCCESS!</span>
+      <span class="box"><span class="who">World</span><span class="tile wild sm"><svg><use href="#i-wild"/></svg></span><span class="tile kind sm"><svg><use href="#i-kind"/></svg></span><span class="who">Hero</span></span>
+      <span class="result"><small>WILD MATCHES</small>SUCCESS!</span>
     </div>
-    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">Oh no, there’s a stone stuck in her tread. She’s not letting anyone help.</p></div>
-    <div class="msg p dots"><p class="bubble" aria-label="The player thinks">•••</p><span class="avatar green" aria-label="Player">P</span></div>
+    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">There’s a stone stuck in her tread. No wonder she’s grumpy! What do you do?</p></div>
   </div>
 </section>
 
-<!-- 8. Character spinner: make it yours -->
-<section class="page" aria-label="Character spinner: make it yours">
-  <span class="eyebrow">Character Spinner</span>
-  <h1>Make It Yours</h1>
-  <p class="lead">Every character gets their own spinner. It starts blank and you choose how it grows.</p>
-  <ol class="steps plain">
-    <li><span class="n">1</span><p class="txt">Take one blank spinner</p></li>
-    <li><span class="n">2</span><p class="txt">Pick <strong class="k-focus">Focus</strong>, <strong class="k-effort">Effort</strong>, or <strong class="k-kind">Kindness</strong></p></li>
-    <li><span class="n">3</span><p class="txt">Draw that symbol in one space</p></li>
-    <li><span class="n">4</span><p class="txt">Leave the other spaces blank for now</p></li>
-  </ol>
-  <div class="tile-row" style="margin-top:6cqw" aria-label="A new Character Spinner: one Focus space and five blank spaces">
-    <span class="tile focus"><svg><use href="#i-focus"/></svg></span>
-    <span class="tile blank"><svg><use href="#i-blank"/></svg></span>
-    <span class="tile blank"><svg><use href="#i-blank"/></svg></span>
-    <span class="tile blank"><svg><use href="#i-blank"/></svg></span>
-    <span class="tile blank"><svg><use href="#i-blank"/></svg></span>
-    <span class="tile blank"><svg><use href="#i-blank"/></svg></span>
-  </div>
-  <div class="dark" style="margin-top:6cqw"><p>You can add a Character Spinner any time that character is part of the spin.</p></div>
-</section>
-
-<!-- 9. Watch them grow -->
-<section class="page" aria-label="Character spinner: watch them grow">
-  <span class="eyebrow">Character Spinner</span>
-  <h1>Watch Them Grow</h1>
-  <p class="lead">When your character does something big, the Narrator can let you draw a new symbol.</p>
-  <h3 style="font:600 var(--fs-h3)/1.2 var(--display);margin:0 0 .6cqw">This is Gus the Bus</h3>
-  <p style="font-size:var(--fs-lead);line-height:1.4;margin-bottom:2.4cqw">Gus is very kind, a little clever, and still has room to grow.</p>
-  <div class="tile-row" aria-label="Gus's spinner: three Kindness, one Focus, two blank">
-    <span class="tile kind"><svg><use href="#i-kind"/></svg></span>
-    <span class="tile kind"><svg><use href="#i-kind"/></svg></span>
-    <span class="tile kind"><svg><use href="#i-kind"/></svg></span>
-    <span class="tile focus"><svg><use href="#i-focus"/></svg></span>
-    <span class="tile blank"><svg><use href="#i-blank"/></svg></span>
-    <span class="tile blank"><svg><use href="#i-blank"/></svg></span>
-  </div>
-  <h3 style="font:600 var(--fs-h3)/1.2 var(--display);margin:5cqw 0 .6cqw">This is Bonnie the Bulldozer</h3>
-  <p style="font-size:var(--fs-lead);line-height:1.4;margin-bottom:2.4cqw">Bonnie tackles problems with pure power, but she can also be curious and thoughtful.</p>
-  <div class="tile-row" aria-label="Bonnie's spinner: four Effort, one Focus, one Kindness">
-    <span class="tile effort"><svg><use href="#i-effort"/></svg></span>
-    <span class="tile effort"><svg><use href="#i-effort"/></svg></span>
-    <span class="tile effort"><svg><use href="#i-effort"/></svg></span>
-    <span class="tile effort"><svg><use href="#i-effort"/></svg></span>
-    <span class="tile focus"><svg><use href="#i-focus"/></svg></span>
-    <span class="tile kind"><svg><use href="#i-kind"/></svg></span>
-  </div>
-  <div class="note">
-    <h4>A full spinner isn’t the goal</h4>
-    <p>We are looking for characters who have developed in their own way. A blank space is just another <strong class="twist-word">Twist</strong>.</p>
-  </div>
-</section>
-
-<!-- 10. Playing a character -->
-<section class="page" aria-label="Playing a character">
-  <span class="eyebrow">For Players</span>
-  <h1 style="margin-bottom:6cqw">Playing a Character</h1>
-  <ol class="steps">
-    <li><span class="n">1</span><div><h3>Talk like your character</h3><p>Instead of "I say hi," try "Hi! I'm Gus!" It's more fun, and it's how you bring them to life.</p></div></li>
-    <li><span class="n">2</span><div><h3>There's no wrong answer</h3><p>Whatever you try, the story finds a way to use it. That's what spinning is for.</p></div></li>
-    <li><span class="n">3</span><div><h3>Ask “What if…?”</h3><p>Not sure what your character would do? Just say what you're thinking. The Narrator will help.</p></div></li>
-    <li><span class="n">4</span><div><h3>Cheer for a <span class="twist-word">Twist</span>, too</h3><p>A miss isn't losing, it's a new part of the story. Some of the best moments come from a <span class="twist-word">Twist</span>.</p></div></li>
-  </ol>
-  <div class="note" style="margin-top:12cqw">
-    <h4>Your character acts however you want</h4>
-    <p>There's no rule book for who your character is, only what your character can do.</p>
-  </div>
-</section>
-
-<!-- 11. Team up -->
-<section class="page" aria-label="Team up">
-  <span class="eyebrow">Team Up</span>
-  <h1>Better Together</h1>
-  <p class="lead">When two characters work together, spin both Character Spinners, plus the World Spinner.</p>
-  <div class="chat">
-    <div class="msg p peach"><p class="bubble">Gus is going to push the log!</p><span class="avatar orange" aria-label="Gus's player">G</span></div>
-    <div class="msg p"><p class="bubble">And Bonnie will push Gus!</p><span class="avatar green" aria-label="Bonnie's player">B</span></div>
-    <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble">That’s a lot of power! Everyone spin for <strong class="k-effort">Effort</strong>.</p></div>
-    <div class="spin-strip" role="img" aria-label="Three spinners land on blank, Effort and Focus. One Effort matches: success!">
-      <span class="side">Spin</span>
-      <span class="box">
-        <span class="tile blank md"><svg><use href="#i-blank"/></svg></span>
-        <span class="tile effort md"><svg><use href="#i-effort"/></svg></span>
-        <span class="tile focus md"><svg><use href="#i-focus"/></svg></span>
-      </span>
-      <span class="result">SUCCESS!</span>
-    </div>
-  </div>
-</section>
-
-<!-- 12. Twists -->
-<section class="page" aria-label="What's a Twist?">
-  <span class="eyebrow">For the Narrator</span>
-  <h1>What’s a <span class="twist-word">Twist</span>?</h1>
-  <p class="lead">When a spin doesn't match, the story doesn't stop. The Narrator adds a <span class="twist-word">Twist</span> and something changes, but play keeps moving.</p>
-  <div class="cards">
-    <div class="card c-blue no-icon"><div><h3>It Gets Harder</h3><p class="sub">Something new stands in the way.</p><p class="eg">The bolt unscrewed, but now the tide is coming in!</p></div></div>
-    <div class="card c-purple no-icon"><div><h3>Someone Steps In</h3><p class="sub">Another character gets a chance to help.</p><p class="eg">Bonnie can only do it with help. What will Gus do?</p></div></div>
-    <div class="card c-red no-icon"><div><h3>It Costs Something</h3><p class="sub">It works, but not for free.</p><p class="eg">Bonnie is moving again but used up her tread patch.</p></div></div>
-  </div>
-  <div class="note" style="margin-top:6cqw"><p>A <strong class="twist-word">Twist</strong> is never “nothing happens.” Something always moves the story forward.</p></div>
-</section>
-
-<!-- 13. Narrator tips -->
-<section class="page" aria-label="Running the game">
-  <span class="eyebrow">For the Narrator</span>
-  <h1>Running the Game</h1>
-  <p class="lead">You don't need a script. A few habits make every session better.</p>
-  <ol class="steps">
-    <li><span class="n">1</span><div><h3>Ask, don’t tell.</h3><p>“What do you see?” or “What does your character do?” gets kids inventing instead of waiting.</p></div></li>
-    <li><span class="n">2</span><div><h3>Say yes when you can</h3><p>If an idea is fun and doesn't break the story, let it happen and spin for the parts that are uncertain.</p></div></li>
-    <li><span class="n">3</span><div><h3>Keep scenes short</h3><p>For young players, a scene that resolves in a few spins holds attention better than one that drags.</p></div></li>
-    <li><span class="n">4</span><div><h3>Follow their energy</h3><p>If they're excited about something you didn't plan, that's the story now.</p></div></li>
-  </ol>
-  <div class="note" style="margin-top:8cqw"><p>There's no wrong way to narrate. The goal is a story everyone's excited to keep telling.</p></div>
-</section>
-
-<!-- 14. Intro adventure -->
-<section class="page" aria-label="Intro adventure: The Tight Squeeze">
-  <span class="eyebrow">Intro Adventure</span>
-  <h1>The Tight Squeeze</h1>
-  <div class="msg n">
-    <span class="avatar" aria-label="Narrator">N</span>
-    <p class="bubble read"><span class="tag">READ ALOUD</span>“Sunny Port Blossom is buzzing! Tonight is the big festival on Granite Peak Isle, but the Skytide Bridge is still closed for repairs. Looks like everyone is going to have to ride Finley the Ferry, but Silas the Crane has already put the party supplies on Finley’s deck and there’s not enough room for anything else. What are we going to do!?”</p>
-  </div>
-  <div class="two-up">
-    <div class="card c-red"><div><h3>The Problem</h3><p>Finley can’t carry everyone and everything. If the bridge opened, the cars could drive over!</p></div></div>
-    <div class="card c-green"><div><h3>How It Ends</h3><p>Everyone reaches Granite Peak. If supplies don’t, the party changes to fit.</p></div></div>
-  </div>
-  <div class="dark" style="margin-top:var(--gap)">
-    <p class="label" style="display:flex;justify-content:space-between;align-items:center">The Chime Clock <span style="display:flex;gap:1.6cqw;color:var(--gold)"><svg width="18" height="18" style="width:4cqw;height:4cqw" aria-hidden="true"><use href="#i-bell"/></svg><svg width="18" height="18" style="width:4cqw;height:4cqw" aria-hidden="true"><use href="#i-bell"/></svg><svg width="18" height="18" style="width:4cqw;height:4cqw" aria-hidden="true"><use href="#i-bell"/></svg></span></p>
-    <p style="font-size:var(--fs-body)">The third chime signals the turning tide, when Finley must set off. Ring a chime when a scene is solved, on the second <span class="twist-word" style="color:#f0884f">Twist</span> in a scene, or when play slows down. Friends can always navigate back to an earlier scene.</p>
-  </div>
-  <p class="section-label">The Three Scenes</p>
-  <div class="scenes-row">
-    <div style="--s:var(--red-soft);--c:var(--red)"><span class="n">1</span>The Dock</div>
-    <div style="--s:var(--purple-soft);--c:var(--purple)"><span class="n">2</span>The Bridge</div>
-    <div style="--s:var(--blue-soft);--c:var(--blue)"><span class="n">3</span>Last Call</div>
-  </div>
-</section>
-
-<!-- 15. Meet the cast -->
-<section class="page" aria-label="Meet the cast">
-  <span class="eyebrow">The Cast</span>
-  <h1>Meet the Cast</h1>
-  <p class="section-label" style="margin-top:2cqw">Players choose a friend, draw a symbol</p>
-  <div class="cast-row">
-    <div class="card c-red"><span class="tile kind sm"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><h3>Gus the Bus</h3><p class="trait">Kindness</p><p>Kind, and always worried. “Rumble-bumble-hum-a-lum!”</p></div>
-    <div class="card c-blue"><span class="tile focus sm"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><h3>Tessa the Tram</h3><p class="trait">Focus</p><p>Organized and always on time. “Ting-a-ling!”</p></div>
-    <div class="card c-purple"><span class="tile effort sm"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><h3>Bonnie the Bulldozer</h3><p class="trait">Effort</p><p>Big, strong, and stubborn. “GRUMBLE-ROOOAR!”</p></div>
-  </div>
-  <p class="section-label">The Narrator plays</p>
-  <div class="cards">
-    <div class="card c-blue npc"><span class="tile focus sm"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Finley the Ferry</h3><p><b>Wants</b> Nobody left behind<br><b>Feels</b> Torn. The tide turns at the third chime.<br><b>Says</b> “If I wait I’m late. If I go, someone’s left!”</p></div></div>
-    <div class="card c-red npc"><span class="tile kind sm"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Silas the Crane</h3><p><b>Wants</b> His work to be acknowledged<br><b>Feels</b> Let down and unnoticed<br><b>Says</b> “I’m not moving until someone says thanks!”</p></div></div>
-    <div class="card c-purple npc"><span class="tile effort sm"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Pip, Skip, and Molly Dash</h3><p><b>Wants</b> To play with the bridge crew<br><b>Feels</b> Happy, unaware of any problem<br><b>Says</b> “You have to catch us first!”</p></div></div>
-  </div>
-</section>
-
-<!-- 16. Scene 1 -->
-<section class="page scene" aria-label="Scene 1: The Dock">
-  <div class="bells" aria-label="No chimes rung yet"><svg><use href="#i-bell"/></svg><svg><use href="#i-bell"/></svg><svg><use href="#i-bell"/></svg></div>
-  <span class="eyebrow">Scene 1 of 3</span>
-  <h1>The Dock</h1>
-  <p class="goal">Goal: Make room on the ferry.</p>
-  <div class="here"><span class="lbl">HERE</span><span class="chip c-blue">Finley</span><span class="chip c-red">Silas</span></div>
-  <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble read">“Finley’s deck is nearly full, and Silas’s supply tower takes up half of it. Silas stands by, arms crossed. Far off, someone giggles at the bridge. What do you do?”</p></div>
-  <p class="section-label">Spin Ideas</p>
-  <div class="cards">
-    <div class="card c-blue"><span class="tile focus"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Focus</h3><p>Spot that Silas could restack to save space.</p></div></div>
-    <div class="card c-purple"><span class="tile effort"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Effort</h3><p>Shift some crates. A little room, but Silas frowns.</p></div></div>
-    <div class="card c-red"><span class="tile kind"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Kindness</h3><p>Thank Silas for his hard work. He’ll restack!</p></div></div>
-  </div>
-  <div class="twist-ideas">
-    <h4>Twist ideas</h4>
-    <p><b class="k-focus">It Gets Harder:</b> The tower wobbles. Catch it!</p>
-    <p><b class="k-effort">Someone Steps In:</b> Finley asks a friend to help.</p>
-  </div>
-  <div class="dark">
-    <p class="label">Ring the next chime when</p>
-    <p class="big">Silas restacks, or the second Twist happens.</p>
-    <p class="small"><span class="y">When it rings:</span> Finley sighs, “If only the bridge were open!”</p>
-    <hr>
-    <p class="small"><span class="y">Stuck?</span> Ask: Has anyone thanked Silas yet?</p>
-  </div>
-</section>
-
-<!-- 17. Scene 2 -->
-<section class="page scene" aria-label="Scene 2: The Bridge">
-  <div class="bells" aria-label="One chime rung"><svg class="on"><use href="#i-bell"/></svg><svg><use href="#i-bell"/></svg><svg><use href="#i-bell"/></svg></div>
-  <span class="eyebrow">Scene 2 of 3</span>
-  <h1>The Bridge</h1>
-  <p class="goal">Goal: Reopen the bridge so cars can drive over.</p>
-  <div class="here"><span class="lbl">HERE</span><span class="chip c-gray">Bridge crew</span><span class="chip c-purple">Dash cars</span></div>
-  <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble read">“The bridge crew’s trucks are zooming in circles instead of building! Three little cars are playing tag with them. What do you do?”</p></div>
-  <p class="section-label">Spin Ideas</p>
-  <div class="cards">
-    <div class="card c-blue"><span class="tile focus"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Focus</h3><p>Spot that the Dash cars love a good race.</p></div></div>
-    <div class="card c-purple"><span class="tile effort"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Effort</h3><p>Race the Dash cars. Win and they’ll stop!</p></div></div>
-    <div class="card c-red"><span class="tile kind"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Kindness</h3><p>Invite them to play once the bridge is done.</p></div></div>
-  </div>
-  <div class="twist-ideas">
-    <h4>Twist ideas</h4>
-    <p><b class="k-kind">It Costs Something:</b> They stop, but you play one round.</p>
-    <p><b class="k-focus">It Gets Harder:</b> More vehicles join the game!</p>
-  </div>
-  <div class="dark">
-    <p class="label">Ring the next chime when</p>
-    <p class="big" style="font-weight:400">The crew is back at work, or the second Twist happens.</p>
-    <hr>
-    <p class="small"><span class="y">Stuck?</span> Default: the Dash cars are playing with the crew.</p>
-  </div>
-</section>
-
-<!-- 18. Scene 3 -->
-<section class="page scene" aria-label="Scene 3: Last Call">
-  <div class="bells" aria-label="Two chimes rung"><svg class="on"><use href="#i-bell"/></svg><svg class="on"><use href="#i-bell"/></svg><svg><use href="#i-bell"/></svg></div>
-  <span class="eyebrow">Scene 3 of 3</span>
-  <h1>Last Call</h1>
-  <p class="goal">Goal: Get everyone and everything ready to sail.</p>
-  <div class="here"><span class="lbl">HERE</span><span class="chip c-blue">Finley</span><span class="chip c-red">Silas</span><span class="chip c-purple">Dash cars, if the bridge is open</span></div>
-  <div class="msg n"><span class="avatar" aria-label="Narrator">N</span><p class="bubble read">“Almost time! The bell tower is about to ring, and Finley’s engine hums. What’s the plan?”</p></div>
-  <p class="section-label">Spin Ideas</p>
-  <div class="cards">
-    <div class="card c-blue"><span class="tile focus"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Focus</h3><p>Show Finley a plan: two trips fit the tide.</p></div></div>
-    <div class="card c-purple"><span class="tile effort"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Effort</h3><p>Load, stack, and push everything into place.</p></div></div>
-    <div class="card c-red"><span class="tile kind"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Kindness</h3><p>Cheer up anyone who feels left behind.</p></div></div>
-  </div>
-  <div class="twist-ideas">
-    <h4>Twist ideas</h4>
-    <p><b class="k-focus">It Gets Harder:</b> One last crate won’t fit!</p>
-    <p><b class="k-kind">It Costs Something:</b> A crate of supplies falls overboard.</p>
-  </div>
-  <div class="dark">
-    <p class="label">Ring the last chime when</p>
-    <p class="big">Everything is aboard, or the tide turns. Friends first!</p>
-    <p class="small" style="margin-top:1.4cqw"><span class="y">Not solved?</span> Silas’s extra supplies wait. A shut bridge means the crew and cars can’t ride, so the party moves to them.</p>
-    <hr style="width:100%">
-    <p class="small"><span class="y">Stuck?</span> Ask: What plan would let Finley make two trips?</p>
-  </div>
-</section>
-
-<!-- 19. Ways to win -->
-<section class="page scene" aria-label="Ways to win">
-  <div class="bells" aria-label="All three chimes rung"><svg class="on"><use href="#i-bell"/></svg><svg class="on"><use href="#i-bell"/></svg><svg class="on"><use href="#i-bell"/></svg></div>
-  <span class="eyebrow">Resolving the Story</span>
-  <h1>Ways to Win</h1>
-  <p class="goal" style="font-weight:400">Any idea that works is a good idea.</p>
-  <div class="cards">
-    <div class="card c-red"><span class="tile kind"><svg aria-hidden="true"><use href="#i-kind"/></svg></span><div><h3>Stack</h3><p>Thank Silas. He restacks and makes room!</p></div></div>
-    <div class="card c-purple"><span class="tile effort"><svg aria-hidden="true"><use href="#i-effort"/></svg></span><div><h3>Help</h3><p>Reopen the bridge. The cars drive over!</p></div></div>
-    <div class="card c-blue"><span class="tile focus"><svg aria-hidden="true"><use href="#i-focus"/></svg></span><div><h3>Wait</h3><p>Show Finley a plan. He waits for a second trip.</p></div></div>
-  </div>
-  <div class="note dashed" style="margin-top:var(--gap)">
-    <p><b>Say yes</b> to little ideas, like squeezing small things into gaps.</p>
-    <p style="margin-top:1.4cqw"><b>Fix one: good. Fix two: great. Fix all three: perfect!</b></p>
-  </div>
-  <div class="twist-ideas">
-    <h4>Secrets to Find <span style="font-size:.7em;color:var(--muted)">Reveal when asked</span></h4>
-    <p>• <b>Silas:</b> A real thank-you gets him restacking.</p>
-    <p>• <b>Dash cars:</b> They aren’t bad, they just want to play.</p>
-    <p>• <b>Finley:</b> He waits once if the plan fits the tide.</p>
-  </div>
-  <div class="dark">
-    <p class="label" style="font:600 var(--fs-h3)/1.2 var(--display);text-transform:none;letter-spacing:0">The Party: Friends First!</p>
-    <ul>
-      <li>Tide turns? Everyone rides. Extra stuff waits.</li>
-      <li>Can't ride? The party moves to them.</li>
-      <li>Short on stuff? Make decorations, be the band!</li>
-      <li>Then everyone draws a new symbol on their spinner.</li>
-    </ul>
-  </div>
-</section>
-
-<!-- 20. Back cover / quick reference -->
-<section class="page back" aria-label="Quick reference">
+<!-- 16. Cheat sheet (back cover) -->
+<section class="page back" aria-label="Cheat sheet">
   <img class="logo" src="../assets/logo.png" alt="QUBES" width="759" height="185">
+  <h2 class="cheat">Cheat Sheet</h2>
   <div class="panel sym">
     <div><svg class="k-focus" aria-hidden="true"><use href="#i-focus"/></svg><span><b class="k-focus">Focus</b> thinks it through</span></div>
     <div><svg class="k-effort" aria-hidden="true"><use href="#i-effort"/></svg><span><b class="k-effort">Effort</b> pushes forward</span></div>
     <div><svg class="k-kind" aria-hidden="true"><use href="#i-kind"/></svg><span><b class="k-kind">Kindness</b> helps a friend</span></div>
-    <div><svg style="color:var(--gold)" aria-hidden="true"><use href="#i-wild"/></svg><span><b class="k-wild">Wild</b> always counts</span></div>
+    <div><svg style="color:var(--gold)" aria-hidden="true"><use href="#i-wild"/></svg><span><b class="k-wild">Wild</b> <small>counts as any symbol.</small></span></div>
   </div>
-  <div class="lower">
-    <div class="panel">
-      <ol class="steps">
-        <li><span class="n">1</span><h3>Set the Scene</h3></li>
-        <li><span class="n">2</span><h3>Say what you do</h3></li>
-        <li><span class="n">3</span><h3>Name a symbol</h3></li>
-        <li><span class="n">4</span><h3>Spin your spinners</h3></li>
-      </ol>
-    </div>
-    <div class="panel match">
-      <h3>Match or Wild? That’s a success</h3>
-      <p>No match? The Narrator adds a <span class="twist-word">Twist</span> to the story.</p>
-    </div>
+  <div class="panel">
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Say what you try</h3></li>
+      <li><span class="n">2</span><h3>Pick a symbol</h3></li>
+      <li><span class="n">3</span><h3>Spin both spinners</h3></li>
+      <li><span class="n">4</span><h3>Pass the World Spinner</h3></li>
+    </ol>
+  </div>
+  <div class="panel results">
+    <p>One match: <b>Success!</b></p>
+    <p>Two matches: <b>Super Success!</b></p>
+    <p>No match: <b>Twist!</b></p>
   </div>
 </section>
 
-<!-- 21. Print & play: make your spinners -->
+<!-- 17. Print & play: make your spinners -->
 <section class="page full-only" aria-label="Make your spinners">
   <span class="eyebrow">Print &amp; Play</span>
   <h1>Make Your Spinners</h1>
@@ -521,27 +407,27 @@
     <div><span class="tile wild"><svg aria-hidden="true"><use href="#i-wild"/></svg></span><b class="k-wild">Wild</b>A star</div>
   </div>
   <div class="note" style="margin-top:3cqw">
-    <h4>Spinning more than one?</h4>
-    <p>Spin each one. If any of them lands on the symbol, or on a Wild, it’s a success.</p>
+    <h4>Spinning both?</h4>
+    <p>Spin your Hero Spinner and the World Spinner, one after the other. One match is a Success, two is a Super Success.</p>
   </div>
 </section>
 
-<!-- 22. Spinner sheet -->
+<!-- 18. Spinner sheet -->
 <section class="page sheet full-only" aria-label="Spinner sheet">
   <h1>Your Spinners</h1>
   <p class="lead">Draw symbols in the dotted circles as the rules tell you. Print more of this page for more players.</p>
   <div class="spinners">
     <div class="spinner"><p class="name">World Spinner</p><svg role="img" aria-label="Blank six-space spinner"><use href="#spinner"/></svg></div>
-    <div class="spinner"><p class="name">Character:<span class="blankline"></span></p><svg role="img" aria-label="Blank six-space spinner"><use href="#spinner"/></svg></div>
-    <div class="spinner"><p class="name">Character:<span class="blankline"></span></p><svg role="img" aria-label="Blank six-space spinner"><use href="#spinner"/></svg></div>
-    <div class="spinner"><p class="name">Character:<span class="blankline"></span></p><svg role="img" aria-label="Blank six-space spinner"><use href="#spinner"/></svg></div>
+    <div class="spinner"><p class="name">Hero:<span class="blankline"></span></p><svg role="img" aria-label="Blank six-space spinner"><use href="#spinner"/></svg></div>
+    <div class="spinner"><p class="name">Hero:<span class="blankline"></span></p><svg role="img" aria-label="Blank six-space spinner"><use href="#spinner"/></svg></div>
+    <div class="spinner"><p class="name">Hero:<span class="blankline"></span></p><svg role="img" aria-label="Blank six-space spinner"><use href="#spinner"/></svg></div>
   </div>
   <p class="foot">QUBES Print &amp; Play · qubesgame.com</p>
 </section>
 
 </main>
 <script>
-  // ?2up: print pages 1-20 two per landscape sheet. The spinner pages are left
+  // ?2up: print pages 1-16 two per landscape sheet. The spinner pages are left
   // out (they're their own full-size download; half-size spinners are too small).
   if (/[?&]2up(&|$)/.test(location.search)) {
     document.body.classList.add('twoup');
